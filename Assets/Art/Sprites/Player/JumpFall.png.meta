@@ -123,225 +123,238 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: jump_fall__0_0
+      name: JumpFall_0
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1828
+        width: 114
+        height: 186
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7032add7e9352e54d9bff2f243b3bf91
+      internalID: -113414952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpFall_1
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 1828
+        width: 114
+        height: 186
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c713a379bd9a3f04fb038dc2f3674f14
+      internalID: 2065522107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpFall_2
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 1829
+        width: 115
+        height: 185
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4b9f7860e4fff4429e2760e9f257310
+      internalID: -1255091006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpFall_3
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 1830
+        width: 116
+        height: 184
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f78e9abd52607849b085d9da3c0c65e
+      internalID: 1311609601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpFall_4
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 1831
+        width: 116
+        height: 183
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 027144c8fd0d73141a1992189822574e
+      internalID: -692248925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpFall_5
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 1831
+        width: 117
+        height: 183
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06f66fd77ca6f7f4797660a22bdb0d6d
+      internalID: -1983878578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpFall_6
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 1831
+        width: 116
+        height: 183
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea8df605700661c45961082c62ae766c
+      internalID: 645415886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpFall_7
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 1830
+        width: 116
+        height: 184
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fe047de79598994682c0941e65f69b9
+      internalID: -28432163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpFall_8
       rect:
         serializedVersion: 2
         x: 91
-        y: 1827
-        width: 116
-        height: 188
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 80169227a9b6643b0800000000000000
-      internalID: -5528613181466255096
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_fall__0_1
-      rect:
-        serializedVersion: 2
-        x: 347
-        y: 1827
-        width: 116
-        height: 188
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c909e457cedb19420800000000000000
-      internalID: 2635096080266465436
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_fall__0_2
-      rect:
-        serializedVersion: 2
-        x: 602
-        y: 1828
-        width: 117
-        height: 187
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1b9085900925ff870800000000000000
-      internalID: 8718778182198102449
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_fall__0_3
-      rect:
-        serializedVersion: 2
-        x: 857
-        y: 1829
-        width: 118
-        height: 186
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f21fd0e45cb0896b0800000000000000
-      internalID: -5289464820300648145
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_fall__0_4
-      rect:
-        serializedVersion: 2
-        x: 1112
-        y: 1830
-        width: 118
+        y: 1573
+        width: 115
         height: 185
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 35e1bbca496198ab0800000000000000
-      internalID: -5005444683036680621
+      spriteID: cf79a3ccea5593a44b7b1ec9b69ffede
+      internalID: -1015898723
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: jump_fall__0_5
+      name: JumpFall_9
       rect:
         serializedVersion: 2
-        x: 1367
-        y: 1830
-        width: 119
-        height: 185
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6f23952290829ed10800000000000000
-      internalID: 2155297916369580790
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_fall__0_6
-      rect:
-        serializedVersion: 2
-        x: 1624
-        y: 1830
-        width: 118
-        height: 185
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 599ed08c3a87e3e70800000000000000
-      internalID: 9096840942166337941
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_fall__0_7
-      rect:
-        serializedVersion: 2
-        x: 1881
-        y: 1829
-        width: 118
-        height: 186
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 843452f32065fb450800000000000000
-      internalID: 6106694187387011912
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_fall__0_8
-      rect:
-        serializedVersion: 2
-        x: 90
+        x: 348
         y: 1572
-        width: 117
-        height: 187
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 114
+        height: 186
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5f3ebeaff2ca1efe0800000000000000
-      internalID: -1161457906811673611
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_fall__0_9
-      rect:
-        serializedVersion: 2
-        x: 347
-        y: 1571
-        width: 116
-        height: 188
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 259e38f7c545d3a50800000000000000
-      internalID: 6502446193245940050
+      spriteID: b05782108dfad8748bfbc8ecbe8e49da
+      internalID: 1225962716
       vertices: []
       indices: 
       edges: []
@@ -350,7 +363,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: b035121849088e649bc77d16d69e16a3
     internalID: 0
     vertices: []
     indices: 
@@ -358,18 +371,20 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      jump_fall__0_0: -5528613181466255096
-      jump_fall__0_1: 2635096080266465436
-      jump_fall__0_2: 8718778182198102449
-      jump_fall__0_3: -5289464820300648145
-      jump_fall__0_4: -5005444683036680621
-      jump_fall__0_5: 2155297916369580790
-      jump_fall__0_6: 9096840942166337941
-      jump_fall__0_7: 6106694187387011912
-      jump_fall__0_8: -1161457906811673611
-      jump_fall__0_9: 6502446193245940050
+      JumpFall_0: -113414952
+      JumpFall_1: 2065522107
+      JumpFall_2: -1255091006
+      JumpFall_3: 1311609601
+      JumpFall_4: -692248925
+      JumpFall_5: -1983878578
+      JumpFall_6: 645415886
+      JumpFall_7: -28432163
+      JumpFall_8: -1015898723
+      JumpFall_9: 1225962716
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -1072,6 +1072,11 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!212 &1348253016 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 1580903058807516992, guid: 42923c5141dbe43479a8d8653c2e15de, type: 3}
+  m_PrefabInstance: {fileID: 98547430322015539}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1456384848
 GameObject:
   m_ObjectHideFlags: 0
@@ -1574,17 +1579,17 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1683901259}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 875400341}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 26.8, y: -5.9}
+  m_SizeDelta: {x: 382.2827, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1683901261
 MonoBehaviour:
@@ -1633,7 +1638,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 72
+  m_fontSize: 55
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -2226,11 +2231,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 466656416175639837, guid: 42923c5141dbe43479a8d8653c2e15de, type: 3}
       propertyPath: m_Offset.x
-      value: -0.03230238
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 466656416175639837, guid: 42923c5141dbe43479a8d8653c2e15de, type: 3}
       propertyPath: m_Offset.y
-      value: -0.016151369
+      value: -0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 802898408461013835, guid: 42923c5141dbe43479a8d8653c2e15de, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1580903058807516992, guid: 42923c5141dbe43479a8d8653c2e15de, type: 3}
       propertyPath: m_Size.x
@@ -2257,12 +2266,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1580903058807516992, guid: 42923c5141dbe43479a8d8653c2e15de, type: 3}
+      propertyPath: m_SpriteSortPoint
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1580903058807516992, guid: 42923c5141dbe43479a8d8653c2e15de, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 196bae82612dcee4db3c5071f148adf5, type: 2}
     - target: {fileID: 3606003130579683155, guid: 42923c5141dbe43479a8d8653c2e15de, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1
+      value: -1.0681
       objectReference: {fileID: 0}
     - target: {fileID: 4408637909360245364, guid: 42923c5141dbe43479a8d8653c2e15de, type: 3}
       propertyPath: m_Name
@@ -2270,7 +2283,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7201731389016674130, guid: 42923c5141dbe43479a8d8653c2e15de, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -6
+      value: -5.98
       objectReference: {fileID: 0}
     - target: {fileID: 7201731389016674130, guid: 42923c5141dbe43479a8d8653c2e15de, type: 3}
       propertyPath: m_LocalPosition.y
@@ -2324,6 +2337,10 @@ PrefabInstance:
       propertyPath: playerAnims
       value: 
       objectReference: {fileID: 1348253015}
+    - target: {fileID: 7637891680612730998, guid: 42923c5141dbe43479a8d8653c2e15de, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 1348253016}
     - target: {fileID: 8250173348687162258, guid: 42923c5141dbe43479a8d8653c2e15de, type: 3}
       propertyPath: m_ActionEvents.Array.data[3].m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
