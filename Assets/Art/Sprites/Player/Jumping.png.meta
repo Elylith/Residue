@@ -156,467 +156,480 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: jump_start__0_0
+      name: Jumping_0
       rect:
         serializedVersion: 2
-        x: 92
-        y: 1801
-        width: 69
-        height: 216
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1095e54c5a5677ed0800000000000000
-      internalID: -2416350912422455039
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_start__0_1
-      rect:
-        serializedVersion: 2
-        x: 339
-        y: 1798
-        width: 83
+        x: 93
+        y: 1802
+        width: 67
         height: 214
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2ce5baa4ead9f85d0800000000000000
-      internalID: -3058052250058662206
+      spriteID: addb00b1537d3ce44b72e8b3195f8fd7
+      internalID: -1169354350
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: jump_start__0_2
+      name: Jumping_1
       rect:
         serializedVersion: 2
-        x: 576
-        y: 1797
-        width: 109
-        height: 204
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ea5e684c452c8f000800000000000000
-      internalID: 70019463554459054
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_start__0_3
-      rect:
-        serializedVersion: 2
-        x: 829
-        y: 1796
-        width: 124
-        height: 191
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8aa4bf479fa936f90800000000000000
-      internalID: -6961550202784494936
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_start__0_4
-      rect:
-        serializedVersion: 2
-        x: 1091
-        y: 1802
-        width: 124
-        height: 177
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: af1fc5c50703d0870800000000000000
-      internalID: 8650623718392656378
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_start__0_5
-      rect:
-        serializedVersion: 2
-        x: 1347
-        y: 1802
-        width: 124
-        height: 177
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cf4142ee76d6caa00800000000000000
-      internalID: 769109929517913340
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_start__0_6
-      rect:
-        serializedVersion: 2
-        x: 1610
-        y: 1800
-        width: 114
-        height: 189
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0157f0723a6b12a60800000000000000
-      internalID: 7647594454103061776
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_start__0_7
-      rect:
-        serializedVersion: 2
-        x: 1886
+        x: 340
         y: 1799
-        width: 90
+        width: 81
         height: 212
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e389ddbd09a21c770800000000000000
-      internalID: 8629225162670970942
+      spriteID: 02f8e5679155aea49b8ebdb61d460a19
+      internalID: -1942310531
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: jump_start__0_8
+      name: Jumping_2
       rect:
         serializedVersion: 2
-        x: 89
-        y: 1548
-        width: 141
-        height: 226
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 577
+        y: 1798
+        width: 107
+        height: 202
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 45eda439ed6a28670800000000000000
-      internalID: 8539571318331989588
+      spriteID: c12c325bb80087d4b9aec8a6ad528cfa
+      internalID: 706462970
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: jump_start__0_9
+      name: Jumping_3
       rect:
         serializedVersion: 2
-        x: 342
-        y: 1554
-        width: 130
-        height: 229
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 830
+        y: 1797
+        width: 121
+        height: 189
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 82a9c39887027a080800000000000000
-      internalID: -9176330013673481688
+      spriteID: 20e5c3a2936b5c541bc69be32b312fbf
+      internalID: 902983116
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: jump_start__0_10
+      name: Jumping_4
       rect:
         serializedVersion: 2
-        x: 598
-        y: 1554
-        width: 130
-        height: 229
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1092
+        y: 1803
+        width: 122
+        height: 175
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 879a11a9d289f1bc0800000000000000
-      internalID: -3810159438106351240
+      spriteID: 6ce5788f249e18d4cbbb96221f942745
+      internalID: -651939055
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: jump_start__0_11
+      name: Jumping_5
       rect:
         serializedVersion: 2
-        x: 854
-        y: 1554
-        width: 130
-        height: 229
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1348
+        y: 1803
+        width: 122
+        height: 175
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e020eacf873179fb0800000000000000
-      internalID: -4641219480625741298
+      spriteID: 537a360def445ff45830a20996d25b7d
+      internalID: 1810771367
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: jump_start__0_12
+      name: Jumping_6
       rect:
         serializedVersion: 2
-        x: 1110
-        y: 1554
-        width: 130
-        height: 229
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1611
+        y: 1801
+        width: 111
+        height: 187
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1f967429d2e794070800000000000000
-      internalID: 8091136939740588529
+      spriteID: 5408d4ef6eb656d4fa86b924f4840a5a
+      internalID: 23548875
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: jump_start__0_13
+      name: Jumping_7
       rect:
         serializedVersion: 2
-        x: 1366
-        y: 1554
-        width: 130
-        height: 229
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1887
+        y: 1800
+        width: 88
+        height: 210
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e69a952d062cb37d0800000000000000
-      internalID: -2937540610827376274
+      spriteID: 77330921ae1332141bc047710107a504
+      internalID: -1426885316
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: jump_start__0_14
+      name: Jumping_8
       rect:
         serializedVersion: 2
-        x: 1622
-        y: 1554
-        width: 130
-        height: 229
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 90
+        y: 1549
+        width: 139
+        height: 224
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 00c235d73c9cd9450800000000000000
-      internalID: 6097251311987928064
+      spriteID: 8f82bc1542b64554491c0e2d443fe877
+      internalID: -26384516
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: jump_start__0_15
-      rect:
-        serializedVersion: 2
-        x: 1878
-        y: 1553
-        width: 135
-        height: 229
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 198c0e8674b299990800000000000000
-      internalID: -7378818928767612783
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_start__0_16
-      rect:
-        serializedVersion: 2
-        x: 86
-        y: 1297
-        width: 141
-        height: 225
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d7a85f5dfd9086de0800000000000000
-      internalID: -1339810032170726787
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_start__0_17
+      name: Jumping_9
       rect:
         serializedVersion: 2
         x: 343
-        y: 1299
-        width: 144
-        height: 219
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        y: 1555
+        width: 128
+        height: 227
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: befd5109227c1ce30800000000000000
-      internalID: 4522114452116856811
+      spriteID: 1b4d89b5fcb2d2e4a8e65aff2e0d2b7b
+      internalID: -1017660062
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: jump_start__0_18
+      name: Jumping_10
       rect:
         serializedVersion: 2
-        x: 600
-        y: 1302
-        width: 140
-        height: 213
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 599
+        y: 1555
+        width: 128
+        height: 227
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c304fd0d865821830800000000000000
-      internalID: 4040438500932141116
+      spriteID: 9871db9b1dd0ce145941b91dc3d76028
+      internalID: 1562454641
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: jump_start__0_19
+      name: Jumping_11
       rect:
         serializedVersion: 2
-        x: 857
-        y: 1307
-        width: 131
-        height: 203
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 855
+        y: 1555
+        width: 128
+        height: 227
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 36fbf574288e30620800000000000000
-      internalID: 2739288644612243299
+      spriteID: 8958ab8dc382f6f4f962920fde547a98
+      internalID: 213415234
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: jump_start__0_20
+      name: Jumping_12
       rect:
         serializedVersion: 2
-        x: 1115
-        y: 1312
-        width: 121
-        height: 193
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1111
+        y: 1555
+        width: 128
+        height: 227
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4150ab53058552580800000000000000
-      internalID: -8852572391004830444
+      spriteID: 37c20ec4b75be294e9ba71b5c32b102a
+      internalID: 99520774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jumping_13
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 1555
+        width: 128
+        height: 227
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 500d361535cd2014c94fd00342015f02
+      internalID: 1200811610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jumping_14
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 1555
+        width: 128
+        height: 227
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0e68c98a1483ab46836c32f19652bc6
+      internalID: -767802954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jumping_15
+      rect:
+        serializedVersion: 2
+        x: 1879
+        y: 1554
+        width: 133
+        height: 227
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfaf6efd0b6cbd341b148feba1b9fa52
+      internalID: -1328687920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jumping_16
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1298
+        width: 139
+        height: 223
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f34301a112b15e4e876400b0ea44558
+      internalID: 1995255648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jumping_17
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 1300
+        width: 142
+        height: 217
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf331a377f08ce846ae3c21c5e47f528
+      internalID: 1972157651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jumping_18
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 1303
+        width: 138
+        height: 210
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd659a2d8840541438978e413c7f5ee4
+      internalID: 2075095243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jumping_19
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 1308
+        width: 128
+        height: 201
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50dcbff58fa56f44bac812fcd674830b
+      internalID: 1643674139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jumping_20
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 1313
+        width: 119
+        height: 191
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69c8018208a78154eb1b02651f023a1b
+      internalID: 1684117289
       vertices: []
       indices: 
       edges: []
@@ -625,7 +638,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 1cefda63b71083d4e98ac0310c21881f
     internalID: 0
     vertices: []
     indices: 
@@ -633,29 +646,31 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      jump_start__0_0: -2416350912422455039
-      jump_start__0_1: -3058052250058662206
-      jump_start__0_10: -3810159438106351240
-      jump_start__0_11: -4641219480625741298
-      jump_start__0_12: 8091136939740588529
-      jump_start__0_13: -2937540610827376274
-      jump_start__0_14: 6097251311987928064
-      jump_start__0_15: -7378818928767612783
-      jump_start__0_16: -1339810032170726787
-      jump_start__0_17: 4522114452116856811
-      jump_start__0_18: 4040438500932141116
-      jump_start__0_19: 2739288644612243299
-      jump_start__0_2: 70019463554459054
-      jump_start__0_20: -8852572391004830444
-      jump_start__0_3: -6961550202784494936
-      jump_start__0_4: 8650623718392656378
-      jump_start__0_5: 769109929517913340
-      jump_start__0_6: 7647594454103061776
-      jump_start__0_7: 8629225162670970942
-      jump_start__0_8: 8539571318331989588
-      jump_start__0_9: -9176330013673481688
+      Jumping_0: -1169354350
+      Jumping_1: -1942310531
+      Jumping_10: 1562454641
+      Jumping_11: 213415234
+      Jumping_12: 99520774
+      Jumping_13: 1200811610
+      Jumping_14: -767802954
+      Jumping_15: -1328687920
+      Jumping_16: 1995255648
+      Jumping_17: 1972157651
+      Jumping_18: 2075095243
+      Jumping_19: 1643674139
+      Jumping_2: 706462970
+      Jumping_20: 1684117289
+      Jumping_3: 902983116
+      Jumping_4: -651939055
+      Jumping_5: 1810771367
+      Jumping_6: 23548875
+      Jumping_7: -1426885316
+      Jumping_8: -26384516
+      Jumping_9: -1017660062
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

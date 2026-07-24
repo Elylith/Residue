@@ -147,401 +147,414 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: jump_land__0_0
+      name: JumpLand_0
       rect:
         serializedVersion: 2
-        x: 91
-        y: 1827
-        width: 116
-        height: 188
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 92
+        y: 1828
+        width: 114
+        height: 186
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 885efad680d39e380800000000000000
-      internalID: -8941548478758132344
+      spriteID: 8eaa256daf30fa9409ee1e52db53d769
+      internalID: 1132840886
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: jump_land__0_1
+      name: JumpLand_1
       rect:
         serializedVersion: 2
-        x: 346
-        y: 1823
-        width: 126
-        height: 198
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 347
+        y: 1824
+        width: 124
+        height: 196
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 231765bf9bfe0b4f0800000000000000
-      internalID: -814887950489325262
+      spriteID: 15246d772719ee6409137cc24df0bf06
+      internalID: 1649165251
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: jump_land__0_2
+      name: JumpLand_2
       rect:
         serializedVersion: 2
-        x: 558
-        y: 1817
-        width: 173
-        height: 211
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 97772ea0006a43e30800000000000000
-      internalID: 4482390048253310841
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_land__0_3
-      rect:
-        serializedVersion: 2
-        x: 800
-        y: 1816
-        width: 167
-        height: 215
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 06533079a277ccaf0800000000000000
-      internalID: -374793644172692128
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_land__0_4
-      rect:
-        serializedVersion: 2
-        x: 1062
-        y: 1816
-        width: 166
-        height: 219
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 52a9b4d5e45012fd0800000000000000
-      internalID: -2368606094889346523
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_land__0_5
-      rect:
-        serializedVersion: 2
-        x: 1317
-        y: 1814
-        width: 157
-        height: 212
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7b57252e6069a8220800000000000000
-      internalID: 2488966700386645431
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_land__0_6
-      rect:
-        serializedVersion: 2
-        x: 1575
-        y: 1811
-        width: 176
-        height: 205
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b25d2d9a71a933c30800000000000000
-      internalID: 4337980292512011563
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_land__0_7
-      rect:
-        serializedVersion: 2
-        x: 1836
-        y: 1801
-        width: 181
-        height: 198
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e1b4a84d98bffc5b0800000000000000
-      internalID: -5345777663270565090
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_land__0_8
-      rect:
-        serializedVersion: 2
-        x: 54
-        y: 1542
-        width: 160
-        height: 180
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 320c1b7a3672c73c0800000000000000
-      internalID: -4360567030232793053
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_land__0_9
-      rect:
-        serializedVersion: 2
-        x: 319
-        y: 1544
-        width: 141
-        height: 160
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 44ad5f9815048b4d0800000000000000
-      internalID: -3118672023002949052
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_land__0_10
-      rect:
-        serializedVersion: 2
-        x: 581
-        y: 1546
-        width: 139
-        height: 147
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 59f5f064b45111390800000000000000
-      internalID: -7849469262487920747
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_land__0_11
-      rect:
-        serializedVersion: 2
-        x: 836
-        y: 1545
-        width: 138
-        height: 154
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cb17318fed0040b30800000000000000
-      internalID: 4252524905789354428
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_land__0_12
-      rect:
-        serializedVersion: 2
-        x: 1092
-        y: 1544
-        width: 133
-        height: 164
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f9e4a8ddde391cf00800000000000000
-      internalID: 1135351230907436703
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_land__0_13
-      rect:
-        serializedVersion: 2
-        x: 1349
-        y: 1546
-        width: 125
-        height: 174
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b0d47a49a91958400800000000000000
-      internalID: 325826641159212299
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_land__0_14
-      rect:
-        serializedVersion: 2
-        x: 1609
-        y: 1542
-        width: 112
-        height: 191
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9262cf24e716e9fc0800000000000000
-      internalID: -3486241866620590551
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_land__0_15
-      rect:
-        serializedVersion: 2
-        x: 1871
-        y: 1545
-        width: 97
-        height: 199
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0b5a8cdeddf186ec0800000000000000
-      internalID: -3573571266280905296
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: jump_land__0_16
-      rect:
-        serializedVersion: 2
-        x: 87
-        y: 1289
-        width: 79
+        x: 559
+        y: 1819
+        width: 171
         height: 208
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: da365130fb413a320800000000000000
-      internalID: 2567919023154357165
+      spriteID: 1e59379c326d58b4eb25cab4a0ba26a5
+      internalID: -93382366
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: jump_land__0_17
+      name: JumpLand_3
       rect:
         serializedVersion: 2
-        x: 348
-        y: 1287
-        width: 67
-        height: 215
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 801
+        y: 1817
+        width: 165
+        height: 213
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 675fc4258cee9eb40800000000000000
-      internalID: 5470165766559823222
+      spriteID: c63903abc2de86c47987fe47d6226121
+      internalID: 112271926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpLand_4
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 1818
+        width: 164
+        height: 216
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e4c8bbfbd7f6d44b8de0ce4c755a8df
+      internalID: 1665236912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpLand_5
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 1815
+        width: 155
+        height: 210
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f155563532d7d7e4980674813a3aa784
+      internalID: 1695064966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpLand_6
+      rect:
+        serializedVersion: 2
+        x: 1576
+        y: 1812
+        width: 174
+        height: 203
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d8c5471def708d45bdf387e83d56730
+      internalID: 268346092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpLand_7
+      rect:
+        serializedVersion: 2
+        x: 1838
+        y: 1803
+        width: 178
+        height: 195
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 447da8f24a903ee4b84b2645e80fd935
+      internalID: -802530223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpLand_8
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1543
+        width: 158
+        height: 178
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fc408465e575774d8747ccfbe91ad59
+      internalID: 556843934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpLand_9
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1545
+        width: 139
+        height: 158
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21a723bac003a334989f3c72bfcf4fd7
+      internalID: -361247616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpLand_10
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 1547
+        width: 137
+        height: 145
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8514c28c312928c4ba3c98c34a9755ff
+      internalID: 350874064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpLand_11
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 1546
+        width: 136
+        height: 152
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2aecbb66d6716f24395a42dbd97c4e9b
+      internalID: 457363589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpLand_12
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 1545
+        width: 131
+        height: 162
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 894cb7e0bbecb944ba2c9668c90cf3cc
+      internalID: 1696078080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpLand_13
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 1547
+        width: 123
+        height: 172
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40ae25522105ae444aa07c702feee686
+      internalID: -871447504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpLand_14
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 1543
+        width: 110
+        height: 189
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc078a08fec95d84db0980fee4d0f538
+      internalID: 281157484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpLand_15
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 1546
+        width: 94
+        height: 197
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d21ed72176407f0469ad144a58e954c8
+      internalID: -1489019195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpLand_16
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1290
+        width: 77
+        height: 205
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86c330cfba093b84f934261fa9b34b60
+      internalID: -964860382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JumpLand_17
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 1288
+        width: 65
+        height: 213
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cb12e63e92f061478c922a9d3047578
+      internalID: -834407245
       vertices: []
       indices: 
       edges: []
@@ -550,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 82edc13762f4e2443aff851f4cc3c820
     internalID: 0
     vertices: []
     indices: 
@@ -558,26 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      jump_land__0_0: -8941548478758132344
-      jump_land__0_1: -814887950489325262
-      jump_land__0_10: -7849469262487920747
-      jump_land__0_11: 4252524905789354428
-      jump_land__0_12: 1135351230907436703
-      jump_land__0_13: 325826641159212299
-      jump_land__0_14: -3486241866620590551
-      jump_land__0_15: -3573571266280905296
-      jump_land__0_16: 2567919023154357165
-      jump_land__0_17: 5470165766559823222
-      jump_land__0_2: 4482390048253310841
-      jump_land__0_3: -374793644172692128
-      jump_land__0_4: -2368606094889346523
-      jump_land__0_5: 2488966700386645431
-      jump_land__0_6: 4337980292512011563
-      jump_land__0_7: -5345777663270565090
-      jump_land__0_8: -4360567030232793053
-      jump_land__0_9: -3118672023002949052
+      JumpLand_0: 1132840886
+      JumpLand_1: 1649165251
+      JumpLand_10: 350874064
+      JumpLand_11: 457363589
+      JumpLand_12: 1696078080
+      JumpLand_13: -871447504
+      JumpLand_14: 281157484
+      JumpLand_15: -1489019195
+      JumpLand_16: -964860382
+      JumpLand_17: -834407245
+      JumpLand_2: -93382366
+      JumpLand_3: 112271926
+      JumpLand_4: 1665236912
+      JumpLand_5: 1695064966
+      JumpLand_6: 268346092
+      JumpLand_7: -802530223
+      JumpLand_8: 556843934
+      JumpLand_9: -361247616
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
