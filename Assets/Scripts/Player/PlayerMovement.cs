@@ -10,7 +10,7 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private Transform groundCheck;
     [SerializeField] private LayerMask groundLayer;
 
-    //[SerializeField] private Animator playerAnims;
+    [SerializeField] private Animator anim;
 
     private float coyoteTime = 0.5f;
     private float coyoteTimeCounter;
@@ -36,6 +36,9 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
+        moveInput = moveAction.ReadValue<Vector2>();
+        HandleAnimations();
+
         if (IsGrounded())
         {
             coyoteTimeCounter = coyoteTime;
@@ -44,9 +47,6 @@ public class PlayerMovement : MonoBehaviour
         {
             coyoteTimeCounter -= Time.deltaTime;
         }
-
-        moveInput = moveAction.ReadValue<Vector2>();
-        HandleAnimations();
     }
 
     private void FixedUpdate()
@@ -71,8 +71,12 @@ public class PlayerMovement : MonoBehaviour
 
     private void HandleAnimations()
     {
-        //playerAnims.SetBool("isIdle", Mathf.Abs(moveInput.x) < 0.1f && IsGrounded());
-        //playerAnims.SetBool("isRunning", Mathf.Abs(moveInput.x) > 0.1f && IsGrounded());
+        anim.SetBool("isJump", rb.linearVelocityY > 0.1f);
+        anim.SetBool("isGrounded", IsGrounded());
+        anim.SetBool("isIdle", Mathf.Abs(moveInput.x) < 0.1f && IsGrounded());
+        anim.SetBool("isWalk", Mathf.Abs(moveInput.x) > 0.1f && IsGrounded());
+
+        anim.SetFloat("YVelocity", rb.linearVelocity.y);
     }
 
     public void OnJump(InputAction.CallbackContext context)
@@ -107,7 +111,7 @@ public class PlayerMovement : MonoBehaviour
         {
             Flip();
         }
-        else if (moveInput.x <0 && isFacingRight)
+        else if (moveInput.x < 0 && isFacingRight)
         {
             Flip();
         }

@@ -1,40 +1,39 @@
+using DG.Tweening;
 using UnityEngine;
 
 public class LeverSystem : MonoBehaviour, IInteractable
 {
     private bool canInteract = true;
-    private float interactCooldown = 1f;
 
-    private bool isPulled;
+    public GameObject movingObject;
+    public Vector2 moveObjectPos;
+    public float moveTime;
 
     public void Interact()
     {
         if (!canInteract)
             return;
 
-        if (!isPulled)
-        {
-            StartLever();
-            GameManager.Instance.interactionText.gameObject.SetActive(false);
-        }
+        StartLever();
+        GameManager.Instance.interactionIndecator.SetActive(false);
     }
 
     public void OnNotTouchPlayer()
     {
-        GameManager.Instance.interactionText.gameObject.SetActive(false);
+        GameManager.Instance.interactionIndecator.SetActive(false);
     }
 
     public void OnTouchPlayer()
     {
-        if (!isPulled)
+        if (canInteract)
         {
-            GameManager.Instance.interactionText.gameObject.SetActive(true);
+            GameManager.Instance.interactionIndecator.SetActive(true);
         }
     }
 
     private void StartLever()
     {
-        Debug.Log("WORKING!");
-        isPulled = true;
+        movingObject.transform.DOMove(moveObjectPos, moveTime);
+        canInteract = false;
     }
 }

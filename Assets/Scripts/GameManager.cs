@@ -1,11 +1,13 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class GameManager : MonoBehaviour
 {  
     public static GameManager Instance;
 
-    public TMP_Text interactionText;
+    public GameObject interactionIndecator;
+    public Image blackScreen;
 
     public GameObject player;
 
