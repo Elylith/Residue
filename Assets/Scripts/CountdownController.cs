@@ -8,6 +8,8 @@ public class CountdownController : MonoBehaviour
     public float maxTime;
     private float currentTime;
 
+    //comment
+
     [SerializeField] private TMP_Text countdownText;
     [SerializeField] private Vector2 playerStartPos;
 
