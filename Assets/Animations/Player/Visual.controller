@@ -53,7 +53,6 @@ AnimatorState:
   m_Speed: 4
   m_CycleOffset: 0
   m_Transitions:
-  - {fileID: -2887652588508070992}
   - {fileID: 4547668224939344514}
   m_StateMachineBehaviours: []
   m_Position: {x: 50, y: 50, z: 0}
@@ -126,7 +125,7 @@ AnimatorStateMachine:
   m_AnyStatePosition: {x: 50, y: 20, z: 0}
   m_EntryPosition: {x: 450, y: -80, z: 0}
   m_ExitPosition: {x: 450, y: 340, z: 0}
-  m_ParentStateMachinePosition: {x: 760, y: -40, z: 0}
+  m_ParentStateMachinePosition: {x: 740, y: 320, z: 0}
   m_DefaultState: {fileID: 7437452214484768823}
 --- !u!1102 &-6227161451487762856
 AnimatorState:
@@ -324,8 +323,7 @@ AnimatorState:
   m_Name: Idle
   m_Speed: 1
   m_CycleOffset: 0
-  m_Transitions:
-  - {fileID: -901620842345506510}
+  m_Transitions: []
   m_StateMachineBehaviours: []
   m_Position: {x: 50, y: 50, z: 0}
   m_IKOnFeet: 0
@@ -380,13 +378,10 @@ AnimatorStateMachine:
     m_Position: {x: 350, y: 40, z: 0}
   - serializedVersion: 1
     m_State: {fileID: -8176245916314335547}
-    m_Position: {x: 350, y: 120, z: 0}
+    m_Position: {x: 370, y: 120, z: 0}
   - serializedVersion: 1
     m_State: {fileID: -6227161451487762856}
     m_Position: {x: 360, y: -60, z: 0}
-  - serializedVersion: 1
-    m_State: {fileID: -1309549994962678940}
-    m_Position: {x: 350, y: 280, z: 0}
   m_ChildStateMachines:
   - serializedVersion: 1
     m_StateMachine: {fileID: -6363614825050202482}
