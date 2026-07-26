@@ -9,7 +9,7 @@ public class CountdownController : MonoBehaviour
     private float currentTime;
 
     [SerializeField] private TMP_Text countdownText;
-    [SerializeField] private Vector2 playerStartPos;
+    [SerializeField] private Transform playerStartPos;
 
     private bool isTeleporting = false;
 
@@ -32,7 +32,7 @@ public class CountdownController : MonoBehaviour
         {
             currentTime -= Time.deltaTime;
         }
-        countdownText.text = "Countdown: " + currentTime.ToString("F2");
+        countdownText.text = currentTime.ToString("F0");
 
         if (currentTime <= 0 && !isTeleporting || playerHealth.currentHealth <= 0 && !isTeleporting)
         {
@@ -47,7 +47,7 @@ public class CountdownController : MonoBehaviour
         isTeleporting = true;
 
         yield return new WaitForSeconds(0.25f);
-        GameManager.Instance.player.transform.position = playerStartPos;
+        GameManager.Instance.player.transform.position = playerStartPos.position;
 
         yield return new WaitForSeconds(1);
         GameManager.Instance.blackScreen.DOFade(0, 1);

@@ -12,6 +12,8 @@ public class PlayerMovement : MonoBehaviour
 
     [SerializeField] private Animator anim;
 
+    [SerializeField] private SpriteRenderer spriteRenderer;
+
     private float coyoteTime = 0.5f;
     private float coyoteTimeCounter;
 
@@ -51,11 +53,18 @@ public class PlayerMovement : MonoBehaviour
 
     private void FixedUpdate()
     {
-        rb.linearVelocity = new Vector2(moveInput.x * moveSpeed, rb.linearVelocityY);
-
-        if (moveInput.x > 0 || moveInput.x < 0)
+        if(!anim.GetCurrentAnimatorStateInfo(0).IsName("Landing_End"))
         {
-            FlipCheck();
+            rb.linearVelocity = new Vector2(moveInput.x * moveSpeed, rb.linearVelocityY);
+
+            if (moveInput.x > 0 || moveInput.x < 0)
+            {
+                FlipCheck();
+            }
+        }
+        else
+        {             
+            rb.linearVelocity = new Vector2(0, rb.linearVelocityY);
         }
     }
 
@@ -81,7 +90,7 @@ public class PlayerMovement : MonoBehaviour
 
     public void OnJump(InputAction.CallbackContext context)
     {
-        if (IsGrounded() && coyoteTimeCounter > 0 && jumpBufferCounter > 0)
+        if (IsGrounded() && coyoteTimeCounter > 0 && jumpBufferCounter > 0 && !anim.GetCurrentAnimatorStateInfo(0).IsName("Landing_End"))
         {
             rb.linearVelocity = new Vector2(rb.linearVelocityX, jumpForce);
             
@@ -119,18 +128,8 @@ public class PlayerMovement : MonoBehaviour
 
     private void Flip()
     {
-        if (isFacingRight)
-        {
-            Vector3 rotator = new Vector3(transform.rotation.x, 180, transform.rotation.z);
-            transform.rotation = Quaternion.Euler(rotator);
-            isFacingRight = !isFacingRight;
-        }
-        else
-        {
-            Vector3 rotator = new Vector3(transform.rotation.x, 0f, transform.rotation.z);
-            transform.rotation = Quaternion.Euler(rotator);
-            isFacingRight = !isFacingRight;
-        }
+        spriteRenderer.flipX = isFacingRight;
+        isFacingRight = !isFacingRight;
     }
 
     private bool IsGrounded()

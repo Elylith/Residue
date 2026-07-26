@@ -11,6 +11,8 @@ public class GameManager : MonoBehaviour
 
     public GameObject player;
 
+    public bool levelCompleted;
+
     private void Awake()
     {
         Instance = this;

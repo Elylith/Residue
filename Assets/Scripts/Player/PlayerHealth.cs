@@ -1,9 +1,24 @@
+using System.Collections;
+using FirstGearGames.SmoothCameraShaker;
+using TMPro;
 using UnityEngine;
 
 public class PlayerHealth : MonoBehaviour
 {
     public float maxHealth;
     public float currentHealth;
+
+    //public TMP_Text healthText;
+    public ShakeData hitShakeData;
+
+    private bool isDamaged = false;
+
+    private DamageFlash damageFlash;
+
+    private void Awake()
+    {
+        damageFlash = GetComponentInChildren<DamageFlash>();       
+    }
 
     private void Start()
     {
@@ -12,7 +27,20 @@ public class PlayerHealth : MonoBehaviour
 
     public void TakeDamage(float damage)
     {
-        currentHealth -= damage;
-        Debug.Log("Health: " + currentHealth);
+        if (currentHealth > 0 && !isDamaged)
+        {
+            StartCoroutine(Hit());
+
+            currentHealth -= damage;
+            damageFlash.CallDamageFlash();
+            CameraShakerHandler.Shake(hitShakeData);
+        }
+    }
+
+    private IEnumerator Hit()
+    {
+        isDamaged = true;
+        yield return new WaitForSeconds(1);
+        isDamaged = false;
     }
 }

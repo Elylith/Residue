@@ -21,6 +21,6 @@ public class LoopsController : MonoBehaviour
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
         }
 
-        loopsText.text = "Loops: " + currentLoops.ToString("F0");
+        loopsText.text = currentLoops.ToString("F0");
     }
 }

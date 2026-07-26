@@ -160,25 +160,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 886251e9a18ece04ea8e61686c173e1b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachinePositionComposer
-  CameraDistance: 10
-  DeadZoneDepth: 0
-  Composition:
-    ScreenPosition: {x: 0, y: 0.2}
-    DeadZone:
-      Enabled: 0
-      Size: {x: 0.2, y: 0.2}
-    HardLimits:
-      Enabled: 0
-      Size: {x: 0.8, y: 0.8}
-      Offset: {x: 0, y: 0}
-  CenterOnActivate: 1
-  TargetOffset: {x: 0.75, y: 0.5, z: 0}
-  Damping: {x: 0.75, y: 2, z: 1}
-  Lookahead:
-    Enabled: 1
-    Time: 0.05
-    Smoothing: 10
-    IgnoreY: 1
 --- !u!114 &182046322
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -191,37 +172,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f9dfa5b682dcd46bda6128250e975f58, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineCamera
-  Priority:
-    Enabled: 0
-    m_Value: 0
-  OutputChannel: 1
-  StandbyUpdate: 2
-  m_StreamingVersion: 20241001
-  m_LegacyPriority: 0
-  Target:
-    TrackingTarget: {fileID: 2014238775}
-    LookAtTarget: {fileID: 0}
-    CustomLookAtTarget: 0
-  Lens:
-    FieldOfView: 34
-    OrthographicSize: 7
-    NearClipPlane: 0.3
-    FarClipPlane: 1000
-    Dutch: 0
-    ModeOverride: 0
-    PhysicalProperties:
-      GateFit: 2
-      SensorSize: {x: 21.946, y: 16.002}
-      LensShift: {x: 0, y: 0}
-      FocusDistance: 10
-      Iso: 200
-      ShutterSpeed: 0.005
-      Aperture: 16
-      BladeCount: 5
-      Curvature: {x: 2, y: 11}
-      BarrelClipping: 0.25
-      Anamorphism: 0
-  BlendHint: 0
 --- !u!4 &182046323
 Transform:
   m_ObjectHideFlags: 0
@@ -573,26 +523,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 72ece51f2901e7445ab60da3685d6b5f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineBrain
-  ShowDebugText: 0
-  ShowCameraFrustum: 1
-  IgnoreTimeScale: 0
-  WorldUpOverride: {fileID: 0}
-  ChannelMask: -1
-  UpdateMethod: 2
-  BlendUpdateMethod: 1
-  LensModeOverride:
-    Enabled: 0
-    DefaultMode: 2
-  DefaultBlend:
-    Style: 1
-    Time: 2
-    CustomCurve:
-      serializedVersion: 2
-      m_Curve: []
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-  CustomBlends: {fileID: 0}
 --- !u!1 &539219806
 GameObject:
   m_ObjectHideFlags: 0
@@ -1534,6 +1464,7 @@ MonoBehaviour:
   interactionIndecator: {fileID: 556296069}
   blackScreen: {fileID: 1004759148}
   player: {fileID: 2014238770}
+  levelCompleted: 0
 --- !u!4 &1633083567
 Transform:
   m_ObjectHideFlags: 0
@@ -1984,11 +1915,6 @@ MonoBehaviour:
 --- !u!1 &2014238770 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4408637909360245364, guid: 42923c5141dbe43479a8d8653c2e15de, type: 3}
-  m_PrefabInstance: {fileID: 98547430322015539}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &2014238775 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 7201731389016674130, guid: 42923c5141dbe43479a8d8653c2e15de, type: 3}
   m_PrefabInstance: {fileID: 98547430322015539}
   m_PrefabAsset: {fileID: 0}
 --- !u!114 &2014238776 stripped
