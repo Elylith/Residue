@@ -18,9 +18,10 @@ public class LoopsController : MonoBehaviour
     {
         if (currentLoops <= 0)
         {
-            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+            //SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+            GameManager.Instance.lose = true;
         }
 
-        loopsText.text = currentLoops.ToString("F0");
+        loopsText.text = "Loops: " + currentLoops.ToString("F0");
     }
 }

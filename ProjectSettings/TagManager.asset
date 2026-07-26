@@ -39,19 +39,19 @@ TagManager:
   - 
   m_SortingLayers:
   - name: BackUI
-    uniqueID: 3124888711
+    uniqueID: 3154645293
     locked: 0
   - name: Default
     uniqueID: 0
     locked: 0
-  - name: Objects
-    uniqueID: 4257356635
+  - name: Object
+    uniqueID: 2891242349
     locked: 0
   - name: Player
-    uniqueID: 3180043755
+    uniqueID: 850212409
     locked: 0
   - name: UI
-    uniqueID: 2284175785
+    uniqueID: 3785135745
     locked: 0
   m_RenderingLayers:
   - Default

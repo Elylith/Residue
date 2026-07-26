@@ -13,6 +13,8 @@ public class PlayerHealth : MonoBehaviour
 
     private bool isDamaged = false;
 
+    public bool isDeath;
+
     private DamageFlash damageFlash;
 
     private void Awake()
@@ -34,6 +36,11 @@ public class PlayerHealth : MonoBehaviour
             currentHealth -= damage;
             damageFlash.CallDamageFlash();
             CameraShakerHandler.Shake(hitShakeData);
+        }
+
+        if (currentHealth <= 0)
+        {
+            isDeath = true;
         }
     }
 

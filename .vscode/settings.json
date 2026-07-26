@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "Residue.slnx"
+    "dotnet.defaultSolution": "Residue 2 lol.slnx"
 }

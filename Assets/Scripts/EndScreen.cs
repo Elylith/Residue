@@ -4,18 +4,21 @@ using UnityEngine.SceneManagement;
 
 public class EndScreen : MonoBehaviour
 {
-    private CanvasGroup canvasGroup;
-
-    private void Awake()
-    {
-        canvasGroup = GetComponentInChildren<CanvasGroup>();
-    }
+    public CanvasGroup completedCanvasGroup;
+    public CanvasGroup loseCanvasGroup;
 
     private void Update()
     {
         if (GameManager.Instance.levelCompleted)
         {
-            canvasGroup.DOFade(1, 0.45f);
+            completedCanvasGroup.DOFade(1, 0.45f);
+            completedCanvasGroup.gameObject.SetActive(true);
+        }
+
+        if (GameManager.Instance.lose)
+        {
+            loseCanvasGroup.DOFade(1, 0.45f);
+            loseCanvasGroup.gameObject.SetActive(true);
         }
     }
     public void NextScene()

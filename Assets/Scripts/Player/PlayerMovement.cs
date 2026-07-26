@@ -27,6 +27,8 @@ public class PlayerMovement : MonoBehaviour
     private InputAction moveAction;
     private InputAction jumpAction;
 
+    public bool isWalked = false;
+
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -48,6 +50,12 @@ public class PlayerMovement : MonoBehaviour
         else
         {
             coyoteTimeCounter -= Time.deltaTime;
+        }
+
+        if (GameManager.Instance.levelCompleted || GameManager.Instance.lose)
+        {
+            jumpForce = 0;
+            moveSpeed = 0;
         }
     }
 
@@ -80,7 +88,7 @@ public class PlayerMovement : MonoBehaviour
 
     private void HandleAnimations()
     {
-        anim.SetBool("isJump", rb.linearVelocityY > 0.1f);
+        anim.SetBool("isJump", rb.linearVelocityY > 0.1f && !IsGrounded());
         anim.SetBool("isGrounded", IsGrounded());
         anim.SetBool("isIdle", Mathf.Abs(moveInput.x) < 0.1f && IsGrounded());
         anim.SetBool("isWalk", Mathf.Abs(moveInput.x) > 0.1f && IsGrounded());
@@ -93,6 +101,7 @@ public class PlayerMovement : MonoBehaviour
         if (IsGrounded() && coyoteTimeCounter > 0 && jumpBufferCounter > 0 && !anim.GetCurrentAnimatorStateInfo(0).IsName("Landing_End"))
         {
             rb.linearVelocity = new Vector2(rb.linearVelocityX, jumpForce);
+            isWalked = true;
             
             jumpBufferCounter = 0;
         }
@@ -124,6 +133,8 @@ public class PlayerMovement : MonoBehaviour
         {
             Flip();
         }
+
+        isWalked = true;
     }
 
     private void Flip()
